@@ -54,7 +54,7 @@ Die Clock kann über einen Button pausiert werden, um die Ausgabe von Trigger-Si
 ## Midi
 <img align="right" width="200" alt="Bildschirmfoto 2024-08-01 um 21 55 05" src="https://github.com/user-attachments/assets/7dc80ba4-6d6d-44ba-9740-984d9debabe0">
 
-Das Midi-Modul ermöglicht es, physische, mit dem Endgerät verbundene MIDI-Geräte zu verwenden, um Frequenzen im Patch auszusenden. Dafür wird die empfangene MIDI-Notennummer in die entsprechende Frequenz dieser Note umgewandelt. Das Ausgangssignal liegt als CV-Signal vor und kann beispielsweise genutzt werden, um die Schwingungsfrequenz eines Oszillators zu steuern.
+Das Midi-Modul ermöglicht es, physische, mit dem Endgerät verbundene MIDI-Geräte zu verwenden, um Frequenzen im Patch auszusenden. Dafür wird die empfangene MIDI-Notennummer in die entsprechende Frequenz dieser Note umgewandelt. Das Ausgangssignal liegt als CV-Signal vor und kann beispielsweise genutzt werden, um die Schwingungsfrequenz eines Oszillators zu steuern. In einer kollaborativen Session erhält kein Nutzer exklusiven Zugriff, sodass die Ausgangsfrequenz von jedem Nutzer gesteuert werden kann, welcher über ein MIDI-Gerät verfügt.
 
 Die Ausgabe des Felds "Data" ist wie folgt aufgeteilt: MIDI-Statusbyte, MIDI-Notennummer, Anschlagsstärke
 
