@@ -4,6 +4,13 @@ Die Module verfügen über ein einheitliches Design, und die Interaktion mit Kom
 
 
 
+## Output
+<img align="right" width="200" src="https://github.com/user-attachments/assets/6e34cad7-a09e-4de9-b115-0779bad429ae">
+
+Das Output-Modul stellt den Hauptausgang des Synthesizers dar. Signale, welche an den Eingang dieses Moduls angeschlossen werden, werden durch die Anwendung als Klänge wiedergegeben. Sollte sich das Modul nicht mehr auf der Arbeitsfläche befinden, wird es durch einen Refresh der Anwendung wiederhergestellt.
+
+<br clear="both">
+
 ## Oszillator
 <img align="right" width="200" alt="Bildschirmfoto 2024-08-01 um 21 23 08" src="https://github.com/user-attachments/assets/7aa500bb-a875-464b-b8e5-3a5a68996d80">
 Der Oszillator ist der zentrale Ausgangspunkt zum Erzeugen von Klängen in einem Patch. Es kann zwischen verschiedenen Wellenformen gewählt werden, sowie die Frequenz eingestellt werden. Diese kann auch über ein CV-Eingangssignal gesteuert werden, indem Module wie andere Oszillatoren, oder ein Sequencer an den "frequency" Eingang angeschlossen werden. Die Intensität der Frequenzsteuerung durch ein CV-Signal kann durch den Regler unterhalb des Eingangs eingestellt werden.
