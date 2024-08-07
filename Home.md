@@ -1,3 +1,3 @@
 # Willkommen im Websynth-Wiki!
 
-Hier befinden sich Informationen zu den Funktionalitäten und der Architektur des Systems.
+Neben Informationen zu den Funktionalitäten und der Architektur des Systems gibt es hier Erklärungen und Tutorials zur Nutzung der Anwendung. Diese können einfach über die entsprechende Wiki-Seite aufgerufen werden.
