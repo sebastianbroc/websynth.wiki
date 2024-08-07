@@ -8,7 +8,7 @@ Die Anwendung besteht aus drei Bereichen:
 * In der **Modulleiste** zur rechten Seite des Interface sind alle verfügbaren Module aufgeführt. Sie können per Drag-and-Drop an beliebigen Orten zur Arbeitsfläche hinzugefügt werden. Eine Übersicht der Module inklusive Funktionserklärungen befinden sich auf der [zugehörigen Wiki-Seite](https://github.com/sebastianbroc/websynth/wiki/Module).
 * Die **Arbeitsfläche** bietet die hauptsächliche Interaktionsschnittstelle zum Synthesizer-Patch. Hier können Module konfiguriert und angeordnet werden, sowie Verbindungen zwischen den Ein- und Ausgängen gezogen werden.
 
-### Erster Klang
+### Erster Patch
 <img align="right" width="500" src="https://github.com/user-attachments/assets/1cad33b0-1b93-4374-84b2-83dc0da0c8e9">
 
 Ein Oszillator bietet eine gute Ausgangsbasis, um einen ersten Klang zu erzeugen. Dafür sind folgende Schritte benötigt:
