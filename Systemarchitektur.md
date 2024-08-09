@@ -30,3 +30,13 @@ Dabei werden über den Event-Bus Moduldaten der Arbeitsfläche entgegen genommen
 
 Neben der reinen Erzeugung von Modulen wird an entsprechenden Eingängen von Modulen, welche die Kontrolle der Intensität eines CV-Eingangssignals ermöglichen, automatisch eine GainNode-Komponente der Web Audio API hinzugefügt, welche den Eingangspegel eines CV-Signals steuern kann. Daher werden nicht lediglich AudioNodes der Web Audio API erstellt, sondern je nach Modul spezifische Datenstrukturen und Einstellungen geschaffen (zum Beispiel besteht das Mixer-Modul aus einem Array von insgesamt 5 GainNodes).
 
+### Websockets
+<img align="right" width="500" src="https://github.com/user-attachments/assets/f02799a6-e0bd-4403-921a-5730b90f8048">
+
+
+Um die Kollaboration zwischen mehreren Nutzern zu ermöglichen, verwaltet ein Websocket-Server die Nachrichten zwischen Mitgliedern einer Session. Sessions erhalten bei ihrer Erstellung einen eindeutigen Code, welcher genutzt werden kann, um einer Session beizutreten.
+
+Bei Änderungen am Patch werden diese unmittelbar als Websocket-Nachricht an den Server gesendet (zum aktuellen Zeitpunkt ist für diese Funktion keine debounce-Funktion aktiv). Der Server sendet diese Änderungen dann an alle Mitglieder der entsprechenden Session (außer an den ursprünglichen Sender). Die Mausposition der Mitglieder wird bei Bewegungen automatisch über den Websocket-Server an alle Clients gesendet - das Aktualisieren der Mausposition ist dabei zwecks der Datenersparnis über eine debounce-Funktion auf ein Intervall von 10ms begrenzt.
+
+<br clear="right">
+
