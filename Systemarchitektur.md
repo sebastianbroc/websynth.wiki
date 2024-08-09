@@ -21,8 +21,12 @@ Um Kommunikationswege so kurz wie möglich zu halten, und eine gute Übersichtli
 ### Arbeitsfläche
 Für die Umsetzung der Arbeitsfläche wurde die [Vue Flow](https://vueflow.dev/)-Komponente eingebunden. Diese bietet eine Fläche, auf welcher frei programmierbare Vue-Komponenten angeordnet und verbunden werden können. Darüber hinaus bietet Vue Flow eine Vielzahl von für dieses Projekt nützlichen Funktionen, wie die Möglichkeit, bei Änderungen an den Daten eines Moduls lediglich die getätigte Änderung zu emittieren, oder Erweiterungen wie die [Minimap](https://vueflow.dev/guide/components/minimap.html) einzubinden. Über [IDB-KeyVal](https://www.npmjs.com/package/idb-keyval/v/3.0.0) wird der Indexed DB-Speicher des Browsers genutzt, um den aktuellen Patch bei Änderungen zu speichern. So geht dieser bei einem Refresh der Anwendung nicht verloren.
 
-Die Arbeitsfläche ist in der Codebase in der Komponente "WorkSpace.Vue" eingebunden.
+Die Arbeitsfläche ist in der Codebase in der Komponente "WorkSpace.vue" eingebunden.
 
 ### Audiokontext
 Für die Generierung von Audio wird die [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) eingebunden.
+Die Verwaltung des gesamten Audiokontextes geschieht in der Hauptansicht der Anwendung "MainView.vue". 
+Dabei werden über den Event-Bus Moduldaten der Arbeitsfläche entgegen genommen und in einem zweischrittigen Prozess im Audio-Kontext umgesetzt - im ersten Schritt werden die den Modulen entsprechenden Audio-Nodes erzeugt, im zweiten Schritt werden die Verbindungen hergestellt. Der Prozess ist zweischrittig, da es andernfalls passieren könnte, dass versucht wird, Verbindungen zu AudioNodes zu schaffen, welche noch nicht im Audio Kontext existieren. 
+
+Neben der reinen Erzeugung von Modulen wird an entsprechenden Eingängen von Modulen, welche die Kontrolle der Intensität eines CV-Eingangssignals ermöglichen, automatisch eine GainNode-Komponente der Web Audio API hinzugefügt, welche den Eingangspegel eines CV-Signals steuern kann. Daher werden nicht lediglich AudioNodes der Web Audio API erstellt, sondern je nach Modul spezifische Datenstrukturen und Einstellungen geschaffen (zum Beispiel besteht das Mixer-Modul aus einem Array von insgesamt 5 GainNodes).
 
